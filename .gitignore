@@ -55,6 +55,4 @@ test-*.js
 *_GUIDE.md
 PROJECT_*.md
 .env.example
-.env
-.env.local
-.env.production
+config.bat
